@@ -20,3 +20,6 @@ Owner expects at least two days of careful work: schedule second-day actual pers
 V4 widget actual 7*8=56, close/Escape, generated copy, 390px host/chat no overflow, apna-v4 active, same-origin only. V5 real mic permission denied gracefully; simulated unsupported hides mic; output opt-in toggles/locale, typed greeting, no captured runtime errors, apna-v5 activated. No successful transcription/audio claimed. V6 initial regex escaping bug fixed with asset/cache version6.1; actual conversation correct/wrong, levels, stop, knowledge close answer, unrelated exit, identity, religious safeguard. 40 arithmetic checks covered all four operators; stats reloaded; 390px fits; apna-v6.1 active. Scores in test browser are synthetic QA data.
 
 V7 session context implementation pending live verification.
+
+
+2026-11-29: V7.1 independently live-verified after fixing invalid string newlines. Actual channel/site/custom follow-ups, reset, quiz exit, mobile390 and captured errors passed. V8 Urdu integration pending live checks. Next: accessibility/customization, local analytics, persistence and second-day regression.
