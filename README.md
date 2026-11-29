@@ -34,3 +34,7 @@ Math/knowledge quiz: ask mujhe math pucho, select easy/medium/hard, bas to stop.
 
 ## V7–V8
 V7.1: bounded session topic follow-ups and explicit forgetting; live chat/mobile regression passed. V8: limited Urdu-script replies, Unicode/custom-Q&A normalization, Urdu/Persian digits, RTL messages. Quiz/context output may remain Roman Urdu. No universal translation claim.
+
+
+## V9 appearance
+Three lightweight themes, larger chat text, instant replies/reduced motion, and a local display label. Actual assistant identity remains Apna AI. No assets or frameworks added.
