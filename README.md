@@ -27,3 +27,6 @@ Friendly Roman Urdu/Hinglish; respectful mainstream Sunni general content. No fa
 index.html / style.css: UI; brain.js / knowledge.js: local brain; storage.js / manager.js: local data; app.js: chat; ai.js / ai-worker.js: optional neural mode; embed.js / widget.js / embed-demo.html: integration; sw.js / manifest.json / icons: PWA.
 
 See DEVELOPMENT.md for checkpoints and remaining QA.
+
+## Learning and voice
+Math/knowledge quiz: ask mujhe math pucho, select easy/medium/hard, bas to stop. Knowledge grading uses token heuristics, not authoritative assessment. Local score/streak stored on-device. Optional voice input requires browser support/permission and may use provider servers; transcript is reviewed before sending. Output is off by default; hardware speech quality not guaranteed. Session context remembers channel/site or exact custom entry; forget context resets it.
