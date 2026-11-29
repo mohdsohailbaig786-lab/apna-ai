@@ -38,3 +38,7 @@ V7.1: bounded session topic follow-ups and explicit forgetting; live chat/mobile
 
 ## V9 appearance
 Three lightweight themes, larger chat text, instant replies/reduced motion, and a local display label. Actual assistant identity remains Apna AI. No assets or frameworks added.
+
+
+## V10 local insights
+Explicitly opt-in; records future local questions only. No server, no cross-visitor analytics, quiz turns excluded. Bounded 200 unique questions/240 chars. Unknown local queries can prefill a Knowledge draft; JSON export contains question text. Clear separately from chat.
