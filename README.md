@@ -48,3 +48,6 @@ Settings checks active service worker shell files via MessageChannel; network si
 
 ### V12 portable backup
 Settings exports custom knowledge and optionally last100 chat messages as unencrypted JSON. Schema-validated preview before merge; exact duplicates skipped, no deletion. Optional chat merge uses role+text, not date chronology. Max2MB/2000 entries/100 messages. Atomic IndexedDB transaction then best-effort local mirror. Excludes profile/name, preferences, insights, voice and model cache.
+
+### V13 data integrity
+IndexedDB is canonical for validated chat on startup; stale local mirrors no longer overwrite it. Input waits for startup, histories are bounded to100 messages, malformed records cannot become message markup. Knowledge imports deduplicate within a file and validate the merged2000-entry ceiling. Storage failures show a fallback/session-only warning, not a false save claim. IndexedDB open is bounded to5 seconds, handles blocked/version-change states, and writes snapshot data. Edits across multiple tabs are not live synchronized; reload before editing in a different tab.
