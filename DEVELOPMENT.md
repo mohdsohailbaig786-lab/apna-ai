@@ -46,3 +46,8 @@ Original general adab4 and mechanical basics5 entries. Preview before explicit A
 
 ## Next work / longitudinal checkpoint
 After V14 live tests, return for a genuine next-day persistence and offline-shell regression. Continue meaningful releases: privacy-first encrypted portable backups (Web Crypto, opt-in local passphrase, never stored), better offline proof and accessibility. Never claim elapsed two-day testing before it happens. This repo is source of truth.
+
+
+### V14 confirmed / next session
+Live release verified2026-11-29. Post-cleanup fresh-page readback dbCustom0/uiCustom0, dbHistory68/uiHistory68, packCards2, cache apna-v14:26/26. Verifier5505b7cdbc10b0c6a96a75f20dcd0c7d. Earlier cleanup verifiers could not see dataset-only results and are superseded by this on-page actual readback. No pack fixtures retained. A separate data-store key regression.v14 contains a non-private next-day sentinel; check then remove it.
+Next: longitudinal persistence regression on2026-11-30 evening Asia/Kolkata, then V15 privacy/backup improvements. Current code source of truth: index uses?v=14, packs.js4661chars, SW apna-v14/26assets. No ceiling, do not finish solely for reaching14. No elapsed two-day claim yet.
