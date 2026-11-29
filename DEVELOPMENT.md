@@ -27,3 +27,6 @@ V7 session context implementation pending live verification.
 V8 live verified: Urdu greeting/identity/RTL, custom Urdu answer, numeral math, scholar/unknown fallback, quiz commands, Roman context, mobile390, errors empty and cache8. V9 appearance preview passed; live checks pending.
 
 V9 live verified: themes, local label safely rendered, large19px/calm/name/theme persisted together after reload; reset and Urdu/math/quiz regression, mobile390 no overflow, errors empty and cache9. V10 insights pending live checks.
+
+V10 verified live: opt-in/off, counts, missed questions, Teach this, JSON export and reload. Cache apna-v10; mobile390 no overflow/errors.
+V11: truthful cache handshake, offline/network signal and storage diagnostics; live verification pending.
