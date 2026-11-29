@@ -30,3 +30,7 @@ See DEVELOPMENT.md for checkpoints and remaining QA.
 
 ## Learning and voice
 Math/knowledge quiz: ask mujhe math pucho, select easy/medium/hard, bas to stop. Knowledge grading uses token heuristics, not authoritative assessment. Local score/streak stored on-device. Optional voice input requires browser support/permission and may use provider servers; transcript is reviewed before sending. Output is off by default; hardware speech quality not guaranteed. Session context remembers channel/site or exact custom entry; forget context resets it.
+
+
+## V7–V8
+V7.1: bounded session topic follow-ups and explicit forgetting; live chat/mobile regression passed. V8: limited Urdu-script replies, Unicode/custom-Q&A normalization, Urdu/Persian digits, RTL messages. Quiz/context output may remain Roman Urdu. No universal translation claim.
