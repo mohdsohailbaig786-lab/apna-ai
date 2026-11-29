@@ -30,3 +30,6 @@ V9 live verified: themes, local label safely rendered, large19px/calm/name/theme
 
 V10 verified live: opt-in/off, counts, missed questions, Teach this, JSON export and reload. Cache apna-v10; mobile390 no overflow/errors.
 V11: truthful cache handshake, offline/network signal and storage diagnostics; live verification pending.
+
+V11 passed live:24/24 cache, simulated23/24 incomplete then restored, update, arithmetic,390px scroll375/errors0/heavy requests0. Full airplane-mode test not claimed.
+V12 portable backup implementation; live tests pending.
