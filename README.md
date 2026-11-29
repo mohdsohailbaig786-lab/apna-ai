@@ -1,2 +1,29 @@
-# apna-ai
-Key-free Roman Urdu browser chatbot. Offline-first, local knowledge and optional on-device AI.
+# Apna AI
+
+Apni zubaan. Apna ilm. Original lightweight Roman Urdu browser chatbot by Mohd Sohail Baig.
+
+Live: https://mohdsohailbaig786-lab.github.io/apna-ai/
+
+## Technology
+- Vanilla HTML/CSS/JS; no build step, server or AI API key.
+- Fast normalized intent, keyword and fuzzy matching; editable local knowledge.
+- IndexedDB history/knowledge with small localStorage backup. JSON import/export.
+- Optional WebLLM 0.2.89 in a module Worker using WebGPU, Qwen3.5-2B-q4f16_1-MLC. Third-party library/model retain their own licenses; see upstream repositories/model card.
+- Versioned service worker, manifest, original SVG/PNG icons, installable in supporting browsers.
+- Embed widget: load widget.js on a host page; iframe mounts only after opening. Demo: embed-demo.html.
+
+## Run and deploy
+Serve this folder over localhost or HTTPS; opening file:// will not support workers/service worker. GitHub Pages: main branch, root. No npm/build command needed. For updates bump all local asset version queries and the apna-v cache version in sw.js. Commit dependencies before index and sw. Never alter another repo to test embeds.
+
+## Limits and privacy
+Rule-based mode is not general intelligence. Neural AI is optional Beta and can hallucinate. Download requires substantial data/storage/memory; use local mode on weaker phones. No remote AI inference endpoint or keys. CDN and model hosts receive download requests/IP as normal; app does not send chat to them. Local data is not shared between visitors and may be cleared by the browser. Export backups. Embedded same-origin instances may share browser storage. Host-site policy can block scripts/iframes.
+
+Free app code has no subscription/paywall; device/data/electricity and external hosting policies are outside the app. No promise of perpetual third-party availability.
+
+## Content
+Friendly Roman Urdu/Hinglish; respectful mainstream Sunni general content. No fatwa service or invented hadith citations. Ask a qualified Sunni scholar for religious rulings. No depictions of Prophet (SAW) or Sahaba.
+
+## Files
+index.html / style.css: UI; brain.js / knowledge.js: local brain; storage.js / manager.js: local data; app.js: chat; ai.js / ai-worker.js: optional neural mode; embed.js / widget.js / embed-demo.html: integration; sw.js / manifest.json / icons: PWA.
+
+See DEVELOPMENT.md for checkpoints and remaining QA.
