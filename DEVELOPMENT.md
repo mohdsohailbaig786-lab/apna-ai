@@ -25,3 +25,5 @@ V7 session context implementation pending live verification.
 2026-11-29: V7.1 independently live-verified after fixing invalid string newlines. Actual channel/site/custom follow-ups, reset, quiz exit, mobile390 and captured errors passed. V8 Urdu integration pending live checks. Next: accessibility/customization, local analytics, persistence and second-day regression.
 
 V8 live verified: Urdu greeting/identity/RTL, custom Urdu answer, numeral math, scholar/unknown fallback, quiz commands, Roman context, mobile390, errors empty and cache8. V9 appearance preview passed; live checks pending.
+
+V9 live verified: themes, local label safely rendered, large19px/calm/name/theme persisted together after reload; reset and Urdu/math/quiz regression, mobile390 no overflow, errors empty and cache9. V10 insights pending live checks.
