@@ -45,3 +45,6 @@ Explicitly opt-in; records future local questions only. No server, no cross-visi
 
 ### V11 offline health
 Settings checks active service worker shell files via MessageChannel; network signal is not proof of connectivity. Shell cache excludes the optional model. Storage estimate/persistence is browser-dependent; keep JSON backups. Full airplane-mode behavior must be checked separately.
+
+### V12 portable backup
+Settings exports custom knowledge and optionally last100 chat messages as unencrypted JSON. Schema-validated preview before merge; exact duplicates skipped, no deletion. Optional chat merge uses role+text, not date chronology. Max2MB/2000 entries/100 messages. Atomic IndexedDB transaction then best-effort local mirror. Excludes profile/name, preferences, insights, voice and model cache.
