@@ -15,3 +15,8 @@ Browser preview remote resources can be blocked by private-context policy; previ
 V5 optional voice, browser support/fallback, clearly disclose speech recognition may use browser-provider service. Next interactive arithmetic and knowledge quiz plus clear assistant/creator identity. Then context, Urdu script, personalization, safe packs, local analytics, accessibility/themes, PWA/offline resilience, backup polish. Optional semantic embeddings only if meaningful and reliable, lazy Worker, never first-load. No fixed version ceiling; only add meaningful tested capabilities.
 
 Owner expects at least two days of careful work: schedule second-day actual persistence/update/offline and regression checks, not artificial idle claims. Each version needs live test before report and before moving on. Keep this ledger current.
+
+## V4–V6 verified, 29 November
+V4 widget actual 7*8=56, close/Escape, generated copy, 390px host/chat no overflow, apna-v4 active, same-origin only. V5 real mic permission denied gracefully; simulated unsupported hides mic; output opt-in toggles/locale, typed greeting, no captured runtime errors, apna-v5 activated. No successful transcription/audio claimed. V6 initial regex escaping bug fixed with asset/cache version6.1; actual conversation correct/wrong, levels, stop, knowledge close answer, unrelated exit, identity, religious safeguard. 40 arithmetic checks covered all four operators; stats reloaded; 390px fits; apna-v6.1 active. Scores in test browser are synthetic QA data.
+
+V7 session context implementation pending live verification.
