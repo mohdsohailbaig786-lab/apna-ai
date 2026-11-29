@@ -33,3 +33,6 @@ V11: truthful cache handshake, offline/network signal and storage diagnostics; l
 
 V11 passed live:24/24 cache, simulated23/24 incomplete then restored, update, arithmetic,390px scroll375/errors0/heavy requests0. Full airplane-mode test not claimed.
 V12 portable backup implementation; live tests pending.
+
+V12 passed live: default export0chat/opt-in68; invalid and>2MB rejected; preview no mutation; duplicate knowledge1->1; optional chat68->69->69; restored answer immediate and persistent.205-message boundary exports last100; apna-v12.2 shell25/25;390px scroll375/errors0. Synthetic fixture cleaned.
+V13 preview: canonical DB beats stale mirror, mirror repaired, inputs enabled after hydration, errors0 and390px scroll375. Live pending.
