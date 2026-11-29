@@ -36,3 +36,13 @@ V12 portable backup implementation; live tests pending.
 
 V12 passed live: default export0chat/opt-in68; invalid and>2MB rejected; preview no mutation; duplicate knowledge1->1; optional chat68->69->69; restored answer immediate and persistent.205-message boundary exports last100; apna-v12.2 shell25/25;390px scroll375/errors0. Synthetic fixture cleaned.
 V13 preview: canonical DB beats stale mirror, mirror repaired, inputs enabled after hydration, errors0 and390px scroll375. Live pending.
+
+
+## V13 live integrity verification — 2026-11-29
+Passed: IndexedDB canonical history wins over stale localStorage; mirror repaired; startup send enabled after hydration; knowledge import exact duplicates collapse to one; merged total over2000 rejected without mutation; imported answer immediately available. Fixtures restored to original history68/custom0. Greeting, fuzzy Roman Urdu, arithmetic, Urdu greeting passed. Cache apna-v13:25/25. Verifier c811284d6417db16f31233d1d1eb874a. Full airplane mode, actual microphone and successful neural inference remain unverified.
+
+## V14 knowledge packs
+Original general adab4 and mechanical basics5 entries. Preview before explicit Add; exact dedup; existing manager limits and storage; downloadable standard knowledge JSON. No remote dependency. Private390px exact-module preview:5 added, no overflow. Live tests pending. Service worker apna-v14 with current query versions.
+
+## Next work / longitudinal checkpoint
+After V14 live tests, return for a genuine next-day persistence and offline-shell regression. Continue meaningful releases: privacy-first encrypted portable backups (Web Crypto, opt-in local passphrase, never stored), better offline proof and accessibility. Never claim elapsed two-day testing before it happens. This repo is source of truth.
