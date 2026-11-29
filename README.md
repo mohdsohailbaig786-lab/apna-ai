@@ -42,3 +42,6 @@ Three lightweight themes, larger chat text, instant replies/reduced motion, and 
 
 ## V10 local insights
 Explicitly opt-in; records future local questions only. No server, no cross-visitor analytics, quiz turns excluded. Bounded 200 unique questions/240 chars. Unknown local queries can prefill a Knowledge draft; JSON export contains question text. Clear separately from chat.
+
+### V11 offline health
+Settings checks active service worker shell files via MessageChannel; network signal is not proof of connectivity. Shell cache excludes the optional model. Storage estimate/persistence is browser-dependent; keep JSON backups. Full airplane-mode behavior must be checked separately.
