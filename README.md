@@ -51,3 +51,7 @@ Settings exports custom knowledge and optionally last100 chat messages as unencr
 
 ### V13 data integrity
 IndexedDB is canonical for validated chat on startup; stale local mirrors no longer overwrite it. Input waits for startup, histories are bounded to100 messages, malformed records cannot become message markup. Knowledge imports deduplicate within a file and validate the merged2000-entry ceiling. Storage failures show a fallback/session-only warning, not a false save claim. IndexedDB open is bounded to5 seconds, handles blocked/version-change states, and writes snapshot data. Edits across multiple tabs are not live synchronized; reload before editing in a different tab.
+
+
+### V13–V14: reliability and topic packs
+V13 adds bounded IndexedDB startup, canonical-history hydration, validated imports and truthful local/session fallback notices. V14 adds9 original optional knowledge entries (general adab4, mechanical basics5). Open Knowledge, expand a pack to review, then Add. Duplicate exact entries are skipped; existing custom knowledge is retained. Download pack JSON works with ordinary knowledge import. All packs are local/light; no model or network download needed. These are basic study notes, not fatwas or professional engineering design advice.
