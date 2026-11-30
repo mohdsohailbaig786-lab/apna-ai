@@ -51,3 +51,8 @@ After V14 live tests, return for a genuine next-day persistence and offline-shel
 ### V14 confirmed / next session
 Live release verified2026-11-29. Post-cleanup fresh-page readback dbCustom0/uiCustom0, dbHistory68/uiHistory68, packCards2, cache apna-v14:26/26. Verifier5505b7cdbc10b0c6a96a75f20dcd0c7d. Earlier cleanup verifiers could not see dataset-only results and are superseded by this on-page actual readback. No pack fixtures retained. A separate data-store key regression.v14 contains a non-private next-day sentinel; check then remove it.
 Next: longitudinal persistence regression on2026-11-30 evening Asia/Kolkata, then V15 privacy/backup improvements. Current code source of truth: index uses?v=14, packs.js4661chars, SW apna-v14/26assets. No ceiling, do not finish solely for reaching14. No elapsed two-day claim yet.
+
+
+## V15 — bounded arithmetic,2026-11-30
+Next-day persistence passed: V14 sentinel retained after browser restart and24h interval; history68/custom0; cache26/26. This is persistence, not proof of a network-off launch.
+Original tiny recursive-descent math parser replaces Function evaluation. Unicode ×/÷/minus and Urdu/Arabic numerals, precedence, parentheses, unary signs and decimals;12-significant-digit display with rounding note.80-character input, nesting12, finite intermediate results bounded1e12. % means remainder, exponent unsupported. Exact private module preview passed12 cases. GitHub readback matches4 changed files. Live V15 tests pending.
