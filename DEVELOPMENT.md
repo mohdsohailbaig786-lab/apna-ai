@@ -67,3 +67,9 @@ Next session V16: original isolated self-test diagnostics page for matching/norm
 
 ## V16 diagnostics,2026-12-01
 Second durability interval passed after browser restart: regression.day2 sentinel intact, history68/custom0, V15.1 cache27/27. New isolated self-test page tests core math/normalization/fuzzy/FAQ/scholar referral/fallback/knowledge shape. No app, storage or model code loaded.21/21 exact private-preview tests; live pending. Cache apna-v16 includes self-test assets. Plan meaningful final polishing: safer clickable answer links/copy controls and consolidated release documentation; do not add heavyweight speculative downloads merely to increase version count.
+
+
+## V16/V17 final verified evidence
+V16 isolated21/21 live and390px/document375/errors[]; generated report six nonpersonal fields21/21 inspected (JSON attachment saving unsupported, no saved attachment claimed). Cache29/29. Verifier ece192929f7ce78233c3a14b72082c24.
+V17 real streamed Ilm answer has safe HTTPS/no-referrer/noopener link; restored bot history has one copy control each. Literal malicious markup creates0images, credentials0links, cap8. Real clipboard denied→manual selection; simulated success branch copied exact text.390px/doc375/errors[]/heavy0. History68/custom0 and insights unchanged restored; core21/21; cache30/30. Verifier67e46385c27376b4150416dfff702c89.
+V18 live so far: cache markerapna-v18,31/31 shell; cache-only real chat2+2→4; known shell200withmarker; uncachedrequest503withtruthfulmessage; history68 restored,insightsunchanged,heavy0. Exact cachedself-test page21/21 (not main-indexfallback). Mobile/final verification pending. This test does not switch device network off; physical airplane mode remains unverified.
