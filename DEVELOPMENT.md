@@ -63,3 +63,7 @@ V15 normalization fix: preserve Unicode operators before wrappers normalize inpu
 ### V15.1 live passed2026-11-30
 Twelve arithmetic cases passed through final reply wrappers: precedence/Unicode/Urdu digits/negative/decimal/zero division/brackets/remainder/large-limit/exponent error. Real390px chat submission returned20;375px document width, errors[] and heavy AI resources0 during test; original68 history restored. Greeting, fuzzy spelling, channel FAQ, Urdu greeting, fatwa refusal and fallback regressions passed. apna-v15.1:27/27 shell. Verifier db1ba96960da3129bd89c2a206180ea0. Neural inference, real voice and full network-off launch remain unverified.
 Next session V16: original isolated self-test diagnostics page for matching/normalization/math; no owner data mutation, no models. Check regression.day2 sentinel after second interval and remove it. Next scheduled2026-12-01T19:30+05:30. Project remains ongoing.
+
+
+## V16 diagnostics,2026-12-01
+Second durability interval passed after browser restart: regression.day2 sentinel intact, history68/custom0, V15.1 cache27/27. New isolated self-test page tests core math/normalization/fuzzy/FAQ/scholar referral/fallback/knowledge shape. No app, storage or model code loaded.21/21 exact private-preview tests; live pending. Cache apna-v16 includes self-test assets. Plan meaningful final polishing: safer clickable answer links/copy controls and consolidated release documentation; do not add heavyweight speculative downloads merely to increase version count.
