@@ -23,7 +23,7 @@ Development and scheduled durability sessions:29 November–1 December2026 (Asia
 |V15|Bounded parser instead of evaluated math code|12 live cases incl.Unicode/Urdu/operators/limits; real390px chat|
 |V16|Isolated repeatable core diagnostics|21/21 live,390px, generated report content; no personal-data scripts/model|
 |V17|Safe HTTPS answer links and copy controls|Streaming/history, literal markup, no credential links,8-link cap; real clipboard denied→manual selection; simulated success branch|
-|V18|Exact cached navigation and explicit cache-only shell probe|Pending final live verification; see DEVELOPMENT.md|
+|V18|Exact cached navigation and explicit cache-only shell probe|Live cache-only shell200withmarker, missingasset503, realchat4; exactcachedself-test21/21;390px/doc375/errors[];31/31 shell|
 
 ## Honest limits
 This is an original educational app built on standard browser technologies, not a newly invented foundation model. The default brain matches authored knowledge and patterns; it does not know everything or browse live facts. Semantic embedding models were deliberately not added to the lightweight baseline.
