@@ -55,3 +55,10 @@ IndexedDB is canonical for validated chat on startup; stale local mirrors no lon
 
 ### V13–V14: reliability and topic packs
 V13 adds bounded IndexedDB startup, canonical-history hydration, validated imports and truthful local/session fallback notices. V14 adds9 original optional knowledge entries (general adab4, mechanical basics5). Open Knowledge, expand a pack to review, then Add. Duplicate exact entries are skipped; existing custom knowledge is retained. Download pack JSON works with ordinary knowledge import. All packs are local/light; no model or network download needed. These are basic study notes, not fatwas or professional engineering design advice.
+
+
+## Complete release/test matrix
+See [RELEASES.md](RELEASES.md) for V1–V18 features, scoped test results and limitations. [Run core checks](self-test.html) for21 fixed examples; this does not certify model/voice/offline behavior.
+
+### V15–V18 hardening
+Bounded non-evaluating arithmetic with Unicode operators and numeral support; isolated core diagnostics; safe text-based HTTPS answer links and copy/manual-select controls; exact cached-page navigation and an explicit cache-only shell probe (not a physical airplane-mode test). No embeddings or always-listening feature is bundled. Neural inference and real voice remain unverified.
